@@ -1,0 +1,11 @@
+# Welcome to the https-casinofast95.com-tr-Lobby-Casino-Main wiki!
++echo "# https-casinofast95.com-tr-Lobby-Casino-Main" >> README.md 
+git init 
+git add README.md 
+git commit -m "ilk commit" 
+git branch -M main "
+[07161433_javascriptdersnotlari.pdf](https://github.com/user-attachments/files/17821442/07161433_javascriptdersnotlari.pdf)
+[Gate of olumpuyos reaxsiyon.txt](https://github.com/user-attachments/files/17821443/Gate.of.olumpuyos.reaxsiyon.txt)
+"
+git remote add origin https://github.com/Recepxx34/https-casinofast95.com-tr-Lobby-Casino-Main.git
+ git push -u origin main+
